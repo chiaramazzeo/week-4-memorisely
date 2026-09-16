@@ -26,7 +26,7 @@ import { ArrowUpCircle, PlusCircle, ChevronDown } from "lucide-react"
  */
 
 const CURRENCY_ACCOUNTS = [
-  { code: "EUR", label: "EUR", accountId: "51568", balance: "1.00", flag: "🇪🇺" },
+  { code: "EUR", label: "EUR", accountId: "51568", balance: "5.00", flag: "🇪🇺" },
   { code: "AUD", label: "AUD", accountId: "30779", balance: "0.00", flag: "🇦🇺" },
   { code: "CAD", label: "CAD", accountId: "15376", balance: "0.00", flag: "🇨🇦" },
   { code: "GBP", label: "GBP", accountId: "13159", balance: "0.00", flag: "🇬🇧" },
@@ -45,7 +45,7 @@ export default function Home() {
       <section className="flex flex-col gap-5">
         <div>
           <h2 className="text-sm font-medium text-muted-foreground">Total balance</h2>
-          <p className="text-3xl font-bold tracking-tight">1.00 EUR</p>
+          <p className="text-3xl font-bold tracking-tight">5.00 EUR</p>
         </div>
         <div className="flex flex-wrap gap-2">
           <Button size="sm" className="rounded-full bg-primary text-primary-foreground hover:bg-primary/90">
